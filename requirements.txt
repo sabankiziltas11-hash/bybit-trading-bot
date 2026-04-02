@@ -1,0 +1,7 @@
+ccxt==4.0.72
+python-dotenv==1.0.0
+requests==2.31.0
+pandas==2.1.0
+numpy==1.24.0
+ta==0.10.2
+schedule==1.2.0
